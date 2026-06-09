@@ -1,0 +1,82 @@
+.sobre-container {
+  background-color: #000;
+  min-height: 100vh;
+  color: white;
+  font-family: Arial;
+}
+
+/* TÍTULO */
+
+.sobre-titulo {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.titulo-principal {
+  font-size: 80px;
+  letter-spacing: 12px;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  color: #999;
+  font-size: 22px;
+}
+
+/* HISTÓRIA */
+
+.historia {
+  margin-top: 50px;
+  padding: 0 50px;
+}
+
+.historia-titulo {
+  font-size: 70px;
+  margin-bottom: 40px;
+}
+
+.historia-conteudo {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.texto-coluna {
+  width: 50%;
+  color: #aaa;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.paragrafo-espaco {
+  margin-top: 30px;
+}
+
+/* FOOTER */
+
+.footer {
+  margin-top: 120px;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 40px;
+}
+
+.logo-texto {
+  font-weight: normal;
+}
+
+.footer-texto {
+  color: #888;
+  font-size: 18px;
+}
